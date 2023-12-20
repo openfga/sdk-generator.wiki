@@ -126,3 +126,7 @@ TODO: Expected low-level client function signatures. Mention storeId first (wher
 ## Per-request override
 
 TODO
+
+
+
+[oauth2]: https://oauth.net/2/
