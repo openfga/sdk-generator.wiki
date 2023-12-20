@@ -12,6 +12,8 @@
   - [Testing basic functionality](Laying-a-foundation#testing-basic-functionality)
   - [Remove unnecessary files](Laying-a-foundation#remove-unnecessary-files)
 - [Quality requirements](Quality-requirements)
+  - [Static analysis tools](Quality-requirements#static-analysis-tools)
+  - [Continuous development](Quality-requirements#continuous-development)
 - [Low-level client](Low-level-client)
   - [Configuration](Low-level-client#configuration)
   - [Per-request override](Low-level-client#per-request-override)
