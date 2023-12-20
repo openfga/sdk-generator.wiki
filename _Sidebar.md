@@ -1,4 +1,4 @@
-[Generating a new SDK](#)
+[Generating a new SDK](Generating-a-new-SDK-for-OpenFGA)
 
 - [Tenets](#tenets)
   - [Consistency](#consistency)
