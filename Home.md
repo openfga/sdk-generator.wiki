@@ -1,0 +1,1 @@
+The OpenFGA SDKs are all auto-generated, which may make it a bit harder to understand and contribute. Read more to understand how to contribute a brand new SDK as well as updates to existing SDKs
