@@ -1,9 +1,9 @@
 [Generating a new SDK](Generating-a-new-SDK-for-OpenFGA)
 
-- [Tenets](#tenets)
-  - [Consistency](#consistency)
-  - [Dependency-light](#dependency-light)
-- [Adding a new SDK](#adding-a-new-sdk)
+- [Tenets](Tenets)
+  - [Consistency](Tenets#Consistency)
+  - [Dependency-light](Tenets#Dependency-light)
+- [Adding a new SDK](Adding-a-new-SDK)
   - [Using the setup script](#using-the-setup-script)
   - [Manually](#manually)
   - [Updating the notice files](#updating-the-notice-files)
