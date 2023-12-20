@@ -119,7 +119,7 @@ ClientCredentials should be only static data, and will not be concerned with per
 calls or retrieving an access token. ClientCredentials will be resolved as part of
 [Authentication](#authentication).
 
-## Function signature format
+## Function signatures
 
 TODO: Expected low-level client function signatures. Mention storeId first (where applicable), then params, then configurations
 
